@@ -1,0 +1,13 @@
+[Unit]
+Description=Directory size index for ls
+
+[Service]
+Type=exec
+ExecStart=%h/.local/bin/sized
+Restart=on-failure
+RestartSec=10
+UMask=0077
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target
